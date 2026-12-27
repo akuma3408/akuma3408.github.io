@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Play Sunrise Zoo: Merge Park in your browser</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="Merge animals, serve visitors and bring a closed zoo back to life. The first 10 levels are free, with nothing to download.">
+<link rel="canonical" href="https://akuma3408.github.io/play/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sunrise Zoo: Merge Park">
+<meta property="og:title" content="Play Sunrise Zoo: Merge Park in your browser">
+<meta property="og:description" content="Merge animals, serve visitors and bring a closed zoo back to life. The first 10 levels are free, with nothing to download.">
+<meta property="og:url" content="https://akuma3408.github.io/play/">
+<meta property="og:image" content="https://akuma3408.github.io/img/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Fredoka:wght@500;600&family=Baloo+2:wght@800&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:#000;color:#fff;font:500 17px/1.5 Fredoka,system-ui,sans-serif}
+.bg{position:fixed;inset:0;background:url(art-bg-splash.webp) center bottom/cover}
+#sa{position:fixed;visibility:hidden;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+main{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;gap:clamp(24px,5vw,72px)}
+iframe{border:0;width:100%;height:100%;display:block}
+.stage{position:relative;width:100%;height:100%;container-type:size;overflow:hidden}
+
+#load{position:absolute;inset:0;z-index:2;display:grid;grid-template-rows:1fr auto;text-align:center;background:linear-gradient(180deg,rgba(255,250,235,.1) 0,rgba(255,250,235,0) 30%,rgba(20,50,30,0) 66%,rgba(20,50,30,.5) 100%),#7FD0EC url(art-bg-splash.webp) center bottom/cover;transition:opacity .35s}
+#load .t{padding:max(9cqh,calc(var(--st,0px) + 5cqh)) 16px 0}
+#load .t b{display:block;font:400 clamp(2.6rem,13.5cqw,4.6rem)/.9 "Lilita One","Arial Black",sans-serif;color:#FFC83D;text-shadow:0 5px 0 #5E3B1B,0 0 2px #5E3B1B,0 10px 24px rgba(0,0,0,.35);letter-spacing:.01em;white-space:nowrap}
+#load .t i{display:inline-block;margin-top:8px;font:600 clamp(1rem,5cqw,1.5rem)/1.5 Fredoka,Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;background:linear-gradient(180deg,#B07A44,#8A5A2E);padding:4px 18px 4px 24px;border-radius:999px;box-shadow:inset 0 0 0 3px #5E3B1B,0 4px 0 #4A2E14}
+#load .t u{display:inline-block;margin-top:10px;font:800 .9rem/1.6 "Baloo 2",Fredoka,sans-serif;text-decoration:none;background:rgba(30,60,40,.55);border-radius:999px;padding:1px 12px;text-shadow:0 1px 1px rgba(0,0,0,.45)}
+#load .b{display:grid;justify-items:center;gap:6px;padding:0 20px calc(40px + var(--sb,0px))}
+#load .bar{width:min(320px,80cqw);height:16px;border-radius:999px;background:rgba(255,255,255,.7);box-shadow:inset 0 0 0 2px #5E3B1B,0 3px 0 rgba(0,0,0,.2);overflow:hidden}
+#load .bar i{display:block;width:100%;height:100%;border-radius:999px;background:linear-gradient(90deg,#FFB21E,#FFC83D);transform:translateX(-100%)}
+#load .n{font:800 1rem/1.5 "Baloo 2",Fredoka,sans-serif;text-shadow:0 2px 0 rgba(0,0,0,.35)}
+.how{display:none;width:300px}
+h1{font:400 44px/1.05 "Lilita One",Fredoka,sans-serif;text-wrap:balance;margin-bottom:14px}
+ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+@media (min-width:700px) and (min-aspect-ratio:4/5){
+  .bg{inset:-40px;background-position:center 30%;filter:blur(18px) brightness(.55)}
+  main{padding:16px}
+  .stage{height:min(100%,900px);width:auto;aspect-ratio:9/18;border-radius:28px;box-shadow:0 0 0 6px #F6D58E,0 24px 60px rgba(0,0,0,.5)}
+}
+@media (min-width:900px) and (min-aspect-ratio:4/5){.how{display:block}}
+</style></head>
+<body><div class="bg"></div><div id="sa"></div>
+<main>
+<section class="how"><h1>Sunrise Zoo: Merge Park</h1>
+<p>The old zoo closed. Johnny and his parrot Toki are bringing it back.</p>
+<ul><li>Tap the nest to get animals.</li><li>Drag two that match together to merge them.</li><li>Serve visitors to earn coins, then build.</li></ul></section>
+<div class="stage"><iframe id="game" src="game.html" title="Sunrise Zoo: Merge Park, playable demo" allow="autoplay; fullscreen"></iframe>
+<div id="load" role="status"><div class="t"><b>Sunrise Zoo</b><i>Merge Park</i><br><u>Build a zoo · open a theme park · make a splash</u></div><div class="b"><div class="bar"><i id="fill"></i></div><div class="n" id="pct">Opening the gates… 0%</div></div></div></div>
+</main>
+<script>
+{ 
+  const box = document.getElementById('load'), fill = document.getElementById('fill'), txt = document.getElementById('pct'), STEPS = [12, 30, 48, 66, 76, 100];
+  let at = 0, over = false, hop = 0;
+  const go = (p, ms, ease) => { fill.style.transition = `transform ${ms}ms ${ease}`; fill.style.transform = `translateX(${p - 100}%)`; };
+  const shown = () => { const m = getComputedStyle(fill).transform.match(/matrix\(([^)]+)\)/), w = fill.offsetWidth; return m && w ? 100 + parseFloat(m[1].split(',')[4])/w*100 : at; };
+  const creep = () => { const next = STEPS.find(s => s > at + .5) || 100; go(next - 1, 9000, 'cubic-bezier(.1,.55,.3,1)'); };
+  const step = p => { if(over || p <= at) return; const from = shown(); at = p; clearTimeout(hop);
+    if(p >= 100){ over = true; go(100, 180, 'linear'); setTimeout(off, 240); return; }
+    if(p > from){ go(p, 250, 'ease-out'); hop = setTimeout(creep, 250); } else creep(); };
+  const off = () => { over = true; clearInterval(tick); txt.textContent = 'Opening the gates… 100%'; box.style.opacity = 0; box.style.pointerEvents = 'none'; setTimeout(() => box.remove(), 400); };
+  const tick = setInterval(() => { txt.textContent = `Opening the gates… ${Math.max(0, Math.min(99, Math.round(shown())))}%`; }, 100);
+  fill.getBoundingClientRect(); creep();
+  addEventListener('message', e => { if(e.source === document.getElementById('game').contentWindow && e.data && typeof e.data.sunriseLoad === 'number') step(e.data.sunriseLoad); });
+  setTimeout(() => { if(!over) off(); }, 60000);
+}
+{ 
+  const frame = document.getElementById('game'), probe = document.getElementById('sa'), px = v => parseFloat(v) || 0;
+  const send = () => { const c = getComputedStyle(probe), wide = matchMedia('(min-width:700px) and (min-aspect-ratio:4/5)').matches;
+    const L = document.getElementById('load'); if(L){ L.style.setProperty('--st', wide ? '0px' : c.paddingTop); L.style.setProperty('--sb', wide ? '0px' : c.paddingBottom); }
+    frame.contentWindow.postMessage({sa: wide ? [0,0,0,0] : [px(c.paddingTop), px(c.paddingRight), px(c.paddingBottom), px(c.paddingLeft)]}, '*'); };
+  addEventListener('message', e => { if(e.source === frame.contentWindow && e.data === 'sunrise:insets') send(); });
+  frame.addEventListener('load', send); addEventListener('resize', send); send(); setTimeout(send, 1500);
+}
+</script></body></html>
