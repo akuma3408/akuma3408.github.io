@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://akuma3408.github.io/sitemap.xml

@@ -3,84 +3,78 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sunrise Zoo: Merge Park — a cozy merge game for iPhone</title>
-<meta name="description" content="Merge animals, serve visitors and rebuild the old Sunrise Zoo with Johnny and the crew. A cozy merge game for iPhone.">
-<meta property="og:title" content="Sunrise Zoo: Merge Park">
-<meta property="og:description" content="Merge animals, serve visitors and rebuild the old Sunrise Zoo.">
-<meta property="og:image" content="hero.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#F6E6CC;--card:#FFFDF8;--ink:#2B2117;--soft:#6B5A45;--green:#1F5B3A;--band:#1F5B3A;--sun:#F7C744;--wood:#8A5A2B;--line:#E4CFAE}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
-a{color:var(--green);font-weight:800}
-.wrap{max-width:1100px;margin:0 auto}
-.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
-.hero{background:var(--band);color:#FFF8EA}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.brand{font-size:clamp(44px,7vw,68px);color:var(--sun);text-shadow:0 4px 0 #5E3B1B}
-.pill{display:inline-block;margin-top:12px;background:linear-gradient(180deg,#A8743E,var(--wood));color:#fff;font:600 15px Fredoka,sans-serif;letter-spacing:.2em;text-transform:uppercase;padding:6px 18px;border-radius:999px;box-shadow:inset 0 0 0 2px #5E3B1B}
-.lead{font-size:20px;max-width:32em;margin:20px 0 24px;color:#EAF3E6}
-.store{display:inline-flex;align-items:center;gap:10px;background:#111;color:#fff;text-decoration:none;border-radius:14px;padding:12px 22px;font:600 18px Fredoka,sans-serif;border:2px solid #444}
-.store small{display:block;font:600 12px Nunito,sans-serif;opacity:.8;letter-spacing:.04em}
-.nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:12px}.nav a{color:var(--sun)}
-.frame{border:10px solid var(--wood);border-radius:22px;box-shadow:inset 0 0 0 3px #5E3B1B,0 18px 40px rgba(0,0,0,.35);overflow:hidden;aspect-ratio:9/14;justify-self:center;width:100%;max-width:380px}
-.frame img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
-h2.sec{font-size:clamp(30px,4vw,40px);margin-bottom:18px}
-.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.feat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}.feat h3{font-size:21px;margin-bottom:6px;color:var(--green)}.feat p{margin:0;color:var(--soft)}
-.shots{display:flex;gap:18px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x mandatory}
-.shots img{width:min(70vw,260px);border-radius:22px;border:6px solid #fff;box-shadow:0 10px 24px rgba(0,0,0,.2);scroll-snap-align:start;flex:none}
-details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:0 0 12px;padding:0 20px}
-summary{cursor:pointer;font:600 19px Fredoka,sans-serif;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:14px}
-summary::after{content:"+";color:var(--green);font-size:24px;line-height:1}details[open] summary::after{content:"–"}summary::-webkit-details-marker{display:none}
-details p{margin:0 0 16px}
-.policy{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,40px)}
-.policy h3{font-size:21px;margin:26px 0 8px}.policy p{max-width:68ch}
-.small{font-size:15px;color:var(--soft)}
-footer{background:var(--band);color:#D9E8D5;font-size:15px}footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}footer a{color:var(--sun)}
-@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.frame{max-width:300px;order:-1}}
-</style>
+<title>Sunrise Zoo: Merge Park, a cozy merge game for iPhone and Android</title>
+<meta name="description" content="Merge animals, serve visitors and bring an old zoo back to life. A cozy merge game coming soon to iPhone and Android. Get launch news or test it early on Android.">
+<link rel="canonical" href="https://akuma3408.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sunrise Zoo: Merge Park">
+<meta property="og:title" content="Sunrise Zoo: Merge Park, a cozy merge game for iPhone and Android">
+<meta property="og:description" content="Merge animals, serve visitors and bring an old zoo back to life. A cozy merge game coming soon to iPhone and Android. Get launch news or test it early on Android.">
+<meta property="og:url" content="https://akuma3408.github.io/">
+<meta property="og:image" content="https://akuma3408.github.io/img/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F3322">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Sunrise Zoo: Merge Park","url":"https://akuma3408.github.io/","image":"https://akuma3408.github.io/img/preview.jpg","description":"A cozy merge game about bringing an old zoo back to life. Merge animals, serve visitors and rebuild the park across 50 levels.","genre":["Merge","Puzzle","Casual"],"gamePlatform":["iPhone","Android"],"operatingSystem":"iOS, Android","applicationCategory":"GameApplication","author":{"@type":"Organization","name":"Blessed Forever"}}</script>
 </head>
 <body>
-<header class="band hero">
-  <div class="wrap">
-    <div>
-      <nav class="nav" aria-label="Page sections"><a href="#play">The game</a><a href="#help">Help</a><a href="#privacy">Privacy Policy</a><a href="#contact">Contact</a></nav>
-      <h1 class="brand">Sunrise Zoo</h1>
-      <div class="pill">Merge Park</div>
-      <p class="lead">Help Johnny bring the old Sunrise Zoo back to life. Merge animals, serve hungry visitors, build new habitats and uncover the zoo's story, one cozy merge at a time.</p>
-      <a class="store" id="storeBtn" href="#contact"><span style="font-size:26px"></span><span><small>COMING SOON ON THE</small>App Store</span></a>
-    </div>
-    <div class="frame"><img src="hero.webp?v=1222" alt="The Sunrise Zoo crew and animals at the zoo gate, with Toki the parrot flying overhead"></div>
-  </div>
+<header class="hero">
+<img class="pic" src="/hero.webp?v=1222" width="810" height="1440" alt="The Sunrise Zoo crew and their animals at the zoo gate, with Toki the parrot flying overhead" fetchpriority="high">
+<div class="txt">
+<h1>Sunrise Zoo <span>Merge Park</span></h1>
+<p class="say">Merge the animals. Bring the old zoo back to life. <span data-until="ios">Coming soon to iPhone and Android.</span></p>
+<div class="stores"></div>
+<div class="signup">
+<form class="join" novalidate>
+<fieldset class="pick"><legend>Which phone will you play on?</legend>
+<label><input type="radio" name="phone" value="iPhone" checked><span>iPhone</span></label>
+<label><input type="radio" name="phone" value="Android"><span>Android</span></label></fieldset>
+<div class="row"><input type="email" name="email" autocomplete="email" placeholder="Your email" aria-label="Your email" required><button class="btn" type="submit">Get launch news</button></div>
+<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+</form>
+<p class="msg" role="status"></p>
+</div>
+<p class="note">An email at launch and the occasional big update. Ages 13 and up. <a href="/#privacy">Privacy Policy</a></p>
+<a class="early" href="/testers" data-until="android" data-count="testers-link">On Android? Play the test version now</a>
+</div>
 </header>
 <main>
-<section class="band" id="play">
-  <div class="wrap">
-    <h2 class="sec">Merge, serve, build</h2>
-    <div class="feats">
-      <div class="feat"><h3>Merge animals</h3><p>Tap generators, drag two matches together and grow eggs into rare animals across a whole zoo of animal families.</p></div>
-      <div class="feat"><h3>Serve visitors</h3><p>A cast of friendly regulars and collectors ask for what they love. Fill their orders to earn coins.</p></div>
-      <div class="feat"><h3>Rebuild the zoo</h3><p>Build 50 levels of habitats, a theme park and a water park, and watch the map come alive.</p></div>
-      <div class="feat"><h3>Mini games and events</h3><p>Treasure Smash, Gold Rush Dig, a lucky wheel, weekly events and holiday boards with extra rewards.</p></div>
-    </div>
-  </div>
-</section>
-<section class="band" style="padding-top:0">
-  <div class="wrap shots">
-    <img src="shot_map.webp?v=1222" alt="The zoo map with events and the menu">
-    <img src="shot_grid.webp?v=1222" alt="The merge grid with the Bird Nest and caged animals">
-    <img src="shot_xmas.webp?v=1222" alt="Holiday Workshop event board">
-    <img src="shot_dig.webp?v=1222" alt="Gold Rush Dig board">
-  </div>
-</section>
-<section class="band" id="help" style="padding-top:0">
-  <div class="wrap">
-    <h2 class="sec">Common questions</h2>
-    <details open><summary>How do I play?</summary>
+<section class="band" id="play"><div class="wrap play">
+<div><h2>Two hamsters make a capybara</h2>
+<p class="lead">Drag two matching animals together and they turn into the next one up. Eggs become peacocks. A frog, eventually, becomes a dragon.</p>
+<div class="how">
+<div><h3>Merge</h3><p>More than 130 animals and creatures across 16 families, from house mice to things no zoo has ever kept.</p></div>
+<div><h3>Serve</h3><p>Visitors line up at the top of your board and ask for what they love. Fill their orders for coins.</p></div>
+<div><h3>Build</h3><p>Spend the coins on aviaries, an aquarium, a theme park and a water park. There are 50 levels to open.</p></div>
+</div></div>
+<div class="phone"><video muted loop playsinline preload="none" poster="/img/play.webp" width="480" height="990" aria-label="Gameplay: merging animals on the Sunrise Zoo board"><source src="/img/play.mp4" type="video/mp4"></video></div>
+</div></section>
+<section class="band tan" id="story"><div class="wrap"><h2>The zoo that closed</h2><p class="lead">Every level tells a little more of the story.</p>
+<div class="strip" tabindex="0" role="region" aria-label="Johnny's story in pictures"><figure class="tale"><img src="/img/story1.webp" loading="lazy" width="640" height="1138" alt=""><figcaption>Johnny grew up two streets from the old Sunrise Zoo. His best friend there was Toki, a big red parrot.</figcaption></figure><figure class="tale"><img src="/img/story2.webp" loading="lazy" width="640" height="1138" alt=""><figcaption>The staff said he could calm any animal. He dreamed of running the place one day.</figcaption></figure><figure class="tale"><img src="/img/story3.webp" loading="lazy" width="640" height="1138" alt=""><figcaption>Then the money ran out, the gates were chained, and the animals were sent away. Johnny took Toki home.</figcaption></figure><figure class="tale"><img src="/img/story4.webp" loading="lazy" width="640" height="1138" alt=""><figcaption>Years later he is back, with rescued animals who need somewhere to live.</figcaption></figure><figure class="tale"><img src="/img/story5.webp" loading="lazy" width="640" height="1138" alt=""><figcaption>Imani believes in the plan. Together they buy the empty lot.</figcaption></figure><figure class="tale"><img src="/img/story7.webp" loading="lazy" width="640" height="1138" alt=""><figcaption>The gate is up. The rest of the zoo is yours to build.</figcaption></figure></div></div></section>
+<section class="band green" id="games"><div class="wrap"><h2>When your board is full, go dig for gold</h2>
+<div class="games"><div><img src="/img/dig.webp" loading="lazy" width="800" height="1422" alt=""><h3>Gold Rush Dig</h3><p>Dig through dirt and rock for buried treasure.</p></div><div><img src="/img/smash.webp" loading="lazy" width="800" height="1422" alt=""><h3>Treasure Smash</h3><p>Pick the right hammer and break it all open.</p></div><div><img src="/img/night.webp" loading="lazy" width="800" height="1422" alt=""><h3>Night Hunt</h3><p>The power is out. Find the animals by flashlight.</p></div><div><img src="/img/box.webp" loading="lazy" width="800" height="1422" alt=""><h3>Mystery boxes</h3><p>Coins, energy, diamonds, or something rare.</p></div></div></div></section>
+<section class="band" id="crew"><div class="wrap"><h2>Meet the crew</h2>
+<div class="strip" tabindex="0" role="region" aria-label="The crew"><figure class="person"><img src="/img/crew-johnny.webp" loading="lazy" width="720" height="900" alt="Johnny"><figcaption><b>Johnny</b>Runs the zoo he loved as a kid</figcaption></figure><figure class="person"><img src="/img/crew-toki.webp" loading="lazy" width="720" height="900" alt="Toki"><figcaption><b>Toki</b>Best friend, lookout, loudest voice in the park</figcaption></figure><figure class="person"><img src="/img/crew-imani.webp" loading="lazy" width="720" height="900" alt="Imani"><figcaption><b>Imani</b>Zoo director with the big plan</figcaption></figure><figure class="person"><img src="/img/crew-ashley.webp" loading="lazy" width="720" height="900" alt="Ashley"><figcaption><b>Ashley</b>Trades diamonds for rare animals</figcaption></figure><figure class="person"><img src="/img/crew-diana.webp" loading="lazy" width="720" height="900" alt="Diana"><figcaption><b>Diana</b>Leads the build crew</figcaption></figure><figure class="person"><img src="/img/crew-ethan.webp" loading="lazy" width="720" height="900" alt="Ethan"><figcaption><b>Ethan</b>Counts every coin twice</figcaption></figure></div></div></section>
+<section class="band green" id="news"><div class="wrap"><h2>Be there when the gates open</h2><div class="stores"></div><div class="signup">
+<form class="join" novalidate>
+<fieldset class="pick"><legend>Which phone will you play on?</legend>
+<label><input type="radio" name="phone" value="iPhone" checked><span>iPhone</span></label>
+<label><input type="radio" name="phone" value="Android"><span>Android</span></label></fieldset>
+<div class="row"><input type="email" name="email" autocomplete="email" placeholder="Your email" aria-label="Your email" required><button class="btn" type="submit">Get launch news</button></div>
+<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+</form>
+<p class="msg" role="status"></p>
+</div>
+<p class="note">An email at launch and the occasional big update. Ages 13 and up. <a href="/#privacy">Privacy Policy</a></p></div></section>
+<section class="band" id="help"><div class="wrap page" style="max-width:820px"><h2 style="margin:0 0 18px">Common questions</h2>
+<details open data-until="ios"><summary>When does it come out?</summary><p>The iPhone version is with Apple for review now, and the Android version is in its test period. Leave your email above and we'll tell you the day it opens.</p></details>
+<details><summary>What does it cost?</summary><p>The game is free to download and play. There are optional purchases, and optional reward videos that only play when you choose to watch one.</p></details>
+<details><summary>How do I play?</summary>
       <p>Tap a generator to make items, then drag two matching items together to merge them into something new. Serve visitors the items they ask for to earn coins, then use coins to build and unlock new areas of the park.</p></details>
     <details><summary>I ran out of energy. What can I do?</summary>
       <p>Energy refills by itself over time. You can also earn energy from the spin wheel, the bonus games and mystery boxes, or refill it with diamonds.</p></details>
@@ -94,20 +88,12 @@ footer{background:var(--band);color:#D9E8D5;font-size:15px}footer .wrap{display:
       <p>Yes. On the iPhone, open Settings, then Screen Time, then Content &amp; Privacy Restrictions, then iTunes &amp; App Store Purchases, and set In-app Purchases to Don't Allow.</p></details>
     <details><summary>The game froze or looks wrong.</summary>
       <p>Close the game completely and reopen it, and make sure your iPhone is on the latest iOS. If it keeps happening, email us with a screenshot and what you were doing when it happened.</p></details>
-  </div>
-</section>
-<section class="band" id="contact" style="padding-top:0">
-  <div class="wrap"><div class="policy">
-    <h2 class="sec" style="margin-bottom:8px">Contact support</h2>
-    <p>Email <a href="mailto:sunrisezoomergepark@gmail.com?subject=Sunrise%20Zoo%20support">sunrisezoomergepark@gmail.com</a>. A real person reads every message and replies within 2 business days.</p>
-    <p class="small">Please include your iPhone model, iOS version, and a screenshot if something looks wrong. For a purchase problem, include the order ID from your Apple receipt.</p>
-  </div></div>
-</section>
-<section class="band" id="privacy" style="padding-top:0">
-  <div class="wrap">
-    <h2 class="sec">Privacy Policy</h2>
-    <div class="policy">
-      <p class="small" style="margin-top:0">Last updated: December 11, 2026</p>
+</div></section>
+<section class="band tan" id="contact"><div class="wrap page" style="max-width:820px"><h2 style="margin:0 0 10px">Contact support</h2>
+<p>Email <a href="mailto:sunrisezoomergepark@gmail.com?subject=Sunrise%20Zoo%20support">sunrisezoomergepark@gmail.com</a>. A real person reads every message and replies within 2 business days.</p>
+<p class="small">Please include your phone model, its software version, and a screenshot if something looks wrong. For a purchase problem, include the order ID from your receipt.</p></div></section>
+<section class="band" id="privacy"><div class="wrap page policy" style="max-width:820px"><h2 style="margin:0 0 10px">Privacy Policy</h2>
+<p class="small" style="margin-top:0">Last updated: December 27, 2026</p>
       <p>This policy explains what information Sunrise Zoo: Merge Park (“the game”, “we”) uses and why. We keep it simple: we don't ask for your name, email address, location, contacts or photos, and you don't need an account to play.</p>
       <h3>Information stored on your device</h3>
       <p>Your game progress, settings and inventory are stored on your phone so the game can remember where you left off. This information stays on your device.</p>
@@ -116,6 +102,9 @@ footer{background:var(--band);color:#D9E8D5;font-size:15px}footer .wrap{display:
       <h3>Tracking and advertising</h3>
       <p>The game offers optional reward videos: you can choose to watch a short video ad to earn a bonus such as extra energy. Ads only play when you tap to watch one. These videos are provided by Google AdMob. To show and measure ads and to prevent fraud, AdMob may collect your device's advertising ID, an approximate location based on your IP address, and basic app usage and performance information. Google handles this information under its own privacy policy at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
       <p>On iPhone, the game asks your permission before any tracking (Apple's App Tracking Transparency prompt). If you say no, videos still play but are not personalized. On Android, you can reset or delete your advertising ID, or opt out of ad personalization, in your phone's Settings under Google, then Ads (or Privacy, then Ads). We do not sell your personal information.</p>
+      <h3>This website</h3>
+      <p>If you join the launch list on this website, we keep the email address you type, whether you play on iPhone or Android, and which link brought you here. We use them only to send you news about Sunrise Zoo. Sign-ups are stored in Google Forms. To be removed, email us at the address below and we'll delete your entry. The launch list is for ages 13 and up.</p>
+      <p>We also count visits: which page was opened and which platform it came from, such as TikTok or Instagram. The count holds no name, email or account, and this site sets no advertising cookies. It is stored in Google Forms too, so Google receives your IP address, as it does for any page it serves. If your browser sends a Do Not Track or Global Privacy Control signal, your visit isn't counted.</p>
       <h3>Emails you send us</h3>
       <p>If you email support, we use your email address and message only to answer you. We don't sell it or share it.</p>
       <h3>Children</h3>
@@ -126,12 +115,9 @@ footer{background:var(--band);color:#D9E8D5;font-size:15px}footer .wrap{display:
       <p>If this policy changes, we'll update the date at the top of this section.</p>
       <h3>Contact</h3>
       <p>Questions about privacy: <strong>sunrisezoomergepark@gmail.com</strong></p>
-    </div>
-  </div>
-</section>
+    </div></section>
 </main>
-<footer class="band" style="padding-block:24px">
-  <div class="wrap"><span>© 2026 Blessed Forever. Sunrise Zoo: Merge Park.</span><span><a href="#help">Help</a> · <a href="#privacy">Privacy Policy</a> · <a href="#contact">Contact</a></span></div>
-</footer>
+<footer><div class="wrap"><span>© 2026 Blessed Forever. Sunrise Zoo: Merge Park.</span><a href="https://www.tiktok.com/@sunrisezoomergepark" rel="noopener">TikTok</a><a href="/press">Press</a><a href="/#help">Help</a><a href="/#privacy">Privacy Policy</a><a href="mailto:sunrisezoomergepark@gmail.com">Contact</a></div></footer>
+<script src="/site.js" defer></script>
 </body>
 </html>
