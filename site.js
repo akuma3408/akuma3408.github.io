@@ -47,7 +47,7 @@ const VISITS = {id: '1FAIpQLSdDqbEIckyJQLRz7Q35Z7dseylnqdlKBhP44eFFdNaUQVh8Tw', 
     box.append(a);
   }
   for (const el of document.querySelectorAll('[data-until]')) if (open.includes(el.dataset.until)) el.hidden = true;
-  for (const el of document.querySelectorAll('[data-after]')) if (open.includes(el.dataset.after)) el.hidden = false;
+  for (const el of document.querySelectorAll('[data-after]')) if (open.includes(el.dataset.after) && STORES[el.dataset.after].state === (el.dataset.state || 'live')) el.hidden = false;
   for (const a of document.querySelectorAll('[data-count]')) a.addEventListener('click', () => count(a.dataset.count));
 
   /* Launch list */
